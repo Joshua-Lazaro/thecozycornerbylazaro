@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50">
+    <div className="flex min-h-screen items-center justify-center bg-zinc-50 px-4">
       <main className="flex w-full max-w-3xl flex-col items-center gap-10 py-24 px-10 bg-white rounded-lg shadow">
         <Image
           src="/images/book1.png"
@@ -14,7 +14,7 @@ export default function Home() {
         />
 
         <div className="text-center">
-          <h1 className="text-3xl font-semibold tracking-tight">
+          <h1 className="text-3xl font-semibold tracking-tight text-black">
             Welcome to The Cozy Corner
           </h1>
           <p className="mt-4 text-zinc-600">
